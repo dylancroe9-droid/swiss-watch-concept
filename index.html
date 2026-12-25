@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Swiss Watch &amp; Clock Shop | Design concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#10151c;--night2:#19212b;--brass:#b9965a;--brass-l:#d9bd85;--ivory:#f7f3ea;--paper:#fffdf8;--ink:#1d232b;--mute:#646a72;--line:#e5ddcb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:18px}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.12}
+h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+h2{font-size:clamp(2rem,4vw,2.9rem)}
+h3{font-size:1.4rem}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.kicker{color:var(--brass);text-transform:uppercase;letter-spacing:.24em;font-size:.76rem;font-weight:600;margin-bottom:14px}
+.lead{color:var(--mute);max-width:56ch;margin-top:14px}
+.ribbon{background:#ffd54a;color:#221c00;text-align:center;font-size:.85rem;font-weight:600;padding:5px 14px}
+header{position:sticky;top:0;z-index:20;background:rgba(16,21,28,.97);color:#fff;border-bottom:1px solid rgba(185,150,90,.35)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:'Playfair Display',serif;font-size:1.22rem;line-height:1.1}
+.logo svg{width:40px;height:40px;flex:none}
+.logo small{display:block;font:600 .66rem 'Source Sans 3',sans-serif;letter-spacing:.26em;color:var(--brass-l);margin-top:3px}
+nav{display:flex;gap:28px;font-size:.98rem}
+nav a{text-decoration:none;color:#c8ccd3}
+nav a:hover{color:var(--brass-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border:1px solid var(--brass);text-decoration:none;font:600 .98rem 'Source Sans 3',sans-serif;letter-spacing:.04em;cursor:pointer;transition:background .15s,color .15s}
+.btn-gold{background:var(--brass);color:#14100a}
+.btn-gold:hover{background:var(--brass-l)}
+.btn-line{color:var(--brass-l)}
+.btn-line:hover{background:var(--brass);color:#14100a}
+.hero{background:var(--night);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.hero-copy{padding:80px 56px 80px max(20px,calc((100vw - 1100px)/2));align-self:center}
+.hero h1 em{color:var(--brass-l);font-style:italic}
+.hero p{color:#c3c8cf;max-width:44ch;margin:22px 0 32px;font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero-img{position:relative;min-height:380px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night),transparent 28%)}
+.facts{background:var(--night2);color:#fff;border-top:1px solid rgba(185,150,90,.35)}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{text-align:center;padding:26px 14px}
+.facts b{display:block;font-family:'Playfair Display',serif;font-weight:500;font-size:1.55rem;color:var(--brass-l)}
+.facts span{font-size:.92rem;color:#b9bfc7}
+section{padding:96px 0}
+.ivory{background:var(--ivory)}
+.center{text-align:center}
+.center .lead{margin-inline:auto}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:34px 30px;border-top:3px solid var(--brass)}
+.panel ul{list-style:none;margin-top:16px}
+.panel li{padding:10px 0;border-bottom:1px solid var(--line)}
+.panel li:last-child{border-bottom:0}
+.brands{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin-top:34px;font-family:'Playfair Display',serif;font-size:1.08rem;color:#4a4f57}
+.tm{font-size:.8rem;color:var(--mute);margin-top:16px}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:46px}
+.pair{background:#fff;border:1px solid var(--line);padding:26px}
+.pair .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pair figure{text-align:center}
+.pair img{width:100%;max-width:200px;margin-inline:auto}
+.pair figcaption{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-top:6px}
+.pair figure+figure figcaption{color:#8a6b32;font-weight:600}
+.pair p{text-align:center;margin-top:16px;font-family:'Playfair Display',serif;font-size:1.1rem}
+.dark{background:var(--night);color:#fff}
+.dark .lead{color:#b9bfc7}
+.story{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.portrait{background:#fff;padding:14px;max-width:300px}
+.portrait img{width:100%}
+.portrait p{color:var(--mute);font-size:.88rem;text-align:center;padding-top:10px}
+.cert{margin-top:22px;max-width:300px;border:6px solid #fff}
+.time{list-style:none;margin-top:36px;border-left:1px solid rgba(185,150,90,.5)}
+.time li{position:relative;padding:0 0 30px 30px}
+.time li:last-child{padding-bottom:0}
+.time li:before{content:"";position:absolute;left:-6px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--brass)}
+.time b{display:block;font-family:'Playfair Display',serif;font-weight:500;font-size:1.35rem;color:var(--brass-l)}
+.time span{color:#c3c8cf}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.showroom{width:100%;height:600px;object-fit:cover}
+.sell{list-style:none;margin:28px 0}
+.sell li{padding:14px 0;border-bottom:1px solid var(--line);font-family:'Playfair Display',serif;font-size:1.18rem}
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px;text-align:left}
+.visit .panel p{margin-top:12px}
+.hours{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin-top:14px}
+footer{background:var(--night);color:#8d949d;font-size:.9rem;padding:34px 0 40px;text-align:center}
+.callbar{display:none}
+@media (max-width:920px){
+  nav{display:none}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:56px 20px}
+  .hero-img{order:-1;height:340px;min-height:0}
+  .hero-img:after{background:linear-gradient(0deg,var(--night),transparent 45%)}
+  .cols,.visit{grid-template-columns:1fr}
+  .story,.split,.pairs{grid-template-columns:1fr;gap:40px}
+  .showroom{height:460px}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  section{padding:66px 0}
+  .bar .btn{display:none}
+  .hero-img{height:260px}
+  .facts ul{grid-template-columns:1fr 1fr}
+  .pair{padding:18px}
+  footer{padding-bottom:100px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px;background:var(--night);border-top:1px solid var(--brass)}
+  .callbar .btn{flex:1}
+  .callbar{padding:13px 10px}
+  .callbar .btn{flex:0 0 auto;width:100%;padding-left:6px;padding-right:6px;white-space:nowrap}
+  .callbar .btn-line{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Design concept for Swiss Watch &amp; Clock Shop by Dylan Roe, <a href="tel:+14042451926">(404) 245-1926</a>. Not their official website.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#d9bd85"><circle cx="20" cy="20" r="18" stroke-width="1.5"/><circle cx="20" cy="20" r="14" stroke-width=".8" stroke-dasharray="1 6.33"/><path d="M20 10v10l7 4" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Swiss Watch &amp; Clock Shop<small>ROSWELL, GEORGIA</small></span>
+    </a>
+    <nav>
+      <a href="#repair">Repair</a>
+      <a href="#restoration">Restoration</a>
+      <a href="#watchmaker">The Watchmaker</a>
+      <a href="#showroom">Showroom</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-gold" href="tel:+17706459665">770-645-9665</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Watch and clock repair</p>
+    <h1>If it can be repaired, <em>it will be done.</em></h1>
+    <p>Cornell Toncz opened his first watch shop in 1969. Every job is done on the premises in Roswell, so your timepiece never leaves the shop.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="tel:+17706459665">Call for a free estimate</a>
+      <a class="btn btn-line" href="#visit">Visit the shop</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="img/IMG_1452.JPG" alt="A watchmaker's hands working on an open watch movement">
+  </div>
+</div>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>1969</b><span>The year he opened his first shop</span></li>
+    <li><b>Life Member</b><span>American Watchmakers-Clockmakers Institute</span></li>
+    <li><b>Guaranteed</b><span>All work</span></li>
+    <li><b>Free</b><span>Estimates, usually while you wait</span></li>
+  </ul>
+</div>
+
+<section id="repair" class="ivory">
+  <div class="wrap center">
+    <p class="kicker">Repair</p>
+    <h2>Any timepiece, antique or modern</h2>
+    <p class="lead">Original factory parts are used when available. When they are not, Cornell has the machinery to make the part by hand.</p>
+    <div class="cols" style="text-align:left">
+      <div class="panel"><h3>Watches</h3><ul><li>Wrist watches</li><li>Pocket watches</li><li>Antique pocket watches</li><li>High grade Swiss watches</li></ul></div>
+      <div class="panel"><h3>Clocks</h3><ul><li>Grandfather clocks</li><li>Mantel clocks</li><li>Wall clocks</li><li>Atmos clocks</li></ul></div>
+      <div class="panel"><h3>While you wait</h3><ul><li>Watch batteries</li><li>Band sizing</li><li>Link removal</li><li>Pin and clasp replacement</li></ul></div>
+    </div>
+    <ul class="brands">
+      <li>Rolex</li><li>Patek Philippe</li><li>Audemars Piguet</li><li>Jaeger-LeCoultre</li><li>IWC</li><li>Omega</li><li>Longines</li><li>TAG Heuer</li><li>Tudor</li><li>Movado</li><li>Hamilton</li><li>Bulova</li><li>Seiko</li><li>Citizen</li><li>Universal Geneve</li><li>Elgin</li>
+    </ul>
+    <p class="tm">And many more. Brand names are trademarks of their owners.</p>
+  </div>
+</section>
+
+<section id="restoration">
+  <div class="wrap center">
+    <p class="kicker">Restoration</p>
+    <h2>Brought back to life</h2>
+    <p class="lead">Complicated repairs and total restorations of family pieces, done at the bench in Roswell.</p>
+    <div class="pairs">
+      <div class="pair">
+        <div class="two">
+          <figure><img src="img/restorable_mantel_clock.jpg" alt="French mantel clock before restoration" loading="lazy"><figcaption>Before</figcaption></figure>
+          <figure><img src="img/restored_mantel_clock.jpg" alt="The same mantel clock after restoration" loading="lazy"><figcaption>After</figcaption></figure>
+        </div>
+        <p>French mantel clock, circa 1850</p>
+      </div>
+      <div class="pair">
+        <div class="two">
+          <figure><img src="img/restorable_alarm_clock.jpg" alt="Alarm clock in pieces before restoration" loading="lazy"><figcaption>Before</figcaption></figure>
+          <figure><img src="img/restored_alarm_clock.jpg" alt="The same alarm clock after restoration" loading="lazy"><figcaption>After</figcaption></figure>
+        </div>
+        <p>100 year old alarm clock</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="watchmaker" class="dark">
+  <div class="wrap story">
+    <div>
+      <div class="portrait">
+        <img src="img/IMG_0308-2.jpg" alt="Cornell Toncz beside grandfather clocks in his showroom" loading="lazy">
+        <p>Cornell Toncz, owner</p>
+      </div>
+      <img class="cert" src="img/IMG_1408.JPG" alt="Life Membership certificate from the American Watchmakers-Clockmakers Institute" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">The watchmaker</p>
+      <h2>A lifetime at the bench</h2>
+      <p class="lead">Trained behind the Iron Curtain and mentored by German and Swiss masters, Cornell came to America looking for freedom and brought his craft with him.</p>
+      <ol class="time">
+        <li><b>Age 13</b><span>Begins formal training, including three years at watch and clockmakers school in Eastern Europe.</span></li>
+        <li><b>1969</b><span>Opens his own shop at twenty-two.</span></li>
+        <li><b>1984</b><span>After several attempts to leave his home country, arrives in the United States. He works in California, then moves to Atlanta.</span></li>
+        <li><b>1996</b><span>Opens the Swiss Watch &amp; Clock Shop in Roswell.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="showroom" class="ivory">
+  <div class="wrap split">
+    <img class="showroom" src="img/IMG_1340.JPG" alt="Grandfather clocks on display in the shop" loading="lazy">
+    <div>
+      <p class="kicker">Showroom</p>
+      <h2>Clocks you have to hear in person</h2>
+      <ul class="sell">
+        <li>Grandfather, mantel and wall clocks</li>
+        <li>Black Forest cuckoo clocks</li>
+        <li>Swiss Army watches by Victorinox</li>
+        <li>Pre-owned and antique wrist and pocket watches</li>
+      </ul>
+      <a class="btn btn-gold" href="#visit">Plan a visit</a>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap center">
+    <p class="kicker">Visit</p>
+    <h2>Come see the shop</h2>
+    <div class="visit">
+      <div class="panel">
+        <h3>Find us</h3>
+        <p>425 Market Place, Suite C<br>Roswell, GA 30075<br>Behind Captain D's on Holcomb Bridge Road</p>
+        <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=425+Market+Place+Suite+C%2C+Roswell%2C+GA+30075" target="_blank" rel="noopener">Get directions</a></p>
+      </div>
+      <div class="panel">
+        <h3>Hours</h3>
+        <div class="hours"><span>Tuesday to Friday</span><span>10 to 4</span><span>Saturday</span><span>10 to 3</span><span>Sunday and Monday</span><span>Closed</span></div>
+      </div>
+      <div class="panel">
+        <h3>Get in touch</h3>
+        <p><a href="tel:+17706459665">770-645-9665</a><br><a href="mailto:swisswatchclock@aol.com">swisswatchclock@aol.com</a></p>
+        <p>Bring your piece in for a free estimate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Swiss Watch &amp; Clock Shop, 425 Market Place, Suite C, Roswell, GA 30075<br>Design concept, not the official website.</div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-gold" href="tel:+17706459665">Call now</a>
+  <a class="btn btn-line" href="#visit">Visit</a>
+</div>
+</body>
+</html>
